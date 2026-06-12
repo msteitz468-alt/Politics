@@ -1,0 +1,22 @@
+--- Missing Pages ---
+Missing: Contradictions/Ideal-vs-Empirical-Regimes (linked from 1 files, e.g. wiki/index.md)
+Missing: Plato (linked from 1 files, e.g. wiki/log.md)
+Missing: Thinkers/.. (linked from 1 files, e.g. wiki/log.md)
+Missing: Concepts/Polity (linked from 1 files, e.g. wiki/log.md)
+Missing: Thinkers/Niccolo-Machiavelli (linked from 3 files, e.g. wiki/Concepts/Political-Morality.md)
+Missing: Schools/Marxism (linked from 1 files, e.g. wiki/Sources/Hayek-Road-to-Serfdom.md)
+Missing: Concepts/Technological-Rationality (linked from 3 files, e.g. wiki/Sources/Marcuse-One-Dimensional-Man.md)
+Missing: Concepts/One-Dimensional-Society (linked from 3 files, e.g. wiki/Sources/Marcuse-One-Dimensional-Man.md)
+Missing: Concepts/False-Needs (linked from 2 files, e.g. wiki/Sources/Marcuse-One-Dimensional-Man.md)
+Missing: Concepts/Consumer-Society (linked from 1 files, e.g. wiki/Sources/Marcuse-One-Dimensional-Man.md)
+Missing: Concepts/Anarchism (linked from 3 files, e.g. wiki/Sources/Orwell-Homage-to-Catalonia.md)
+Missing: Concepts/Propaganda (linked from 3 files, e.g. wiki/Sources/Orwell-Homage-to-Catalonia.md)
+Missing: Concepts/Communism (linked from 3 files, e.g. wiki/Sources/Orwell-Homage-to-Catalonia.md)
+Missing: Concepts/Workers-Control (linked from 1 files, e.g. wiki/Sources/Orwell-Homage-to-Catalonia.md)
+Missing: Thinkers/Theodor-Adorno (linked from 1 files, e.g. wiki/Thinkers/Herbert-Marcuse.md)
+Missing: Thinkers/Max-Horkheimer (linked from 1 files, e.g. wiki/Thinkers/Herbert-Marcuse.md)
+Missing: Thinkers/Jürgen-Habermas (linked from 1 files, e.g. wiki/Thinkers/Herbert-Marcuse.md)
+Missing: Thinkers/Alexander-Hamilton (linked from 1 files, e.g. wiki/Thinkers/Robert-Putnam.md)
+Missing: Thinkers/James-Madison (linked from 1 files, e.g. wiki/Thinkers/Robert-Putnam.md)
+
+--- Orphaned Pages ---

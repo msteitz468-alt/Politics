@@ -1,0 +1,7 @@
+# Source material — excluded from repo
+raw/
+
+# Obsidian / LibreOffice lock and temp files
+.~lock.*#
+*.docx
+.obsidian/workspace*.json
